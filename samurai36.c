@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
     int a;
-    printf("Enter a number :")
+    printf("Enter any number  :")
     if(a>=0){
         printf("Positive");
     }else{
